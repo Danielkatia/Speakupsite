@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Speak Up is a supportive community where people can share, connect, and find guidance.">
+  <meta name="theme-color" content="#123a47">
+  <title>Speak Up | Share, Connect, Grow</title>
+
+  <link rel="preload" href="bg.jpg" as="image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Speak Up home">
+        <span class="brand-mark"><i class="fa-solid fa-comment-dots"></i></span>
+        <span>Speak <strong>Up</strong></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary navigation">
+        <button class="menu-close" type="button" aria-label="Close navigation"><i class="fa-solid fa-xmark"></i></button>
+        <a href="#top">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Stories</a>
+        <a href="#gallery">Community</a>
+        <a href="#contact">Contact</a>
+        <div class="talk-menu">
+          <button class="nav-cta talk-toggle" type="button" aria-expanded="false" aria-controls="talk-panel">
+            Talk to us <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </button>
+          <div class="talk-panel" id="talk-panel" hidden>
+            <div class="talk-panel-header">
+              <div class="talk-bot-avatar"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <strong>Speak Up Assistant</strong>
+                <span><i class="status-dot"></i> Available on WhatsApp</span>
+              </div>
+            </div>
+            <div class="chat-messages" id="chat-messages" aria-live="polite">
+              <div class="chat-bubble bot">Hi! 👋 I’m the Speak Up Assistant. How can we support you today?</div>
+            </div>
+            <div class="quick-replies" aria-label="Quick questions">
+              <button type="button" data-message="I would like to talk to someone.">Talk to someone</button>
+              <button type="button" data-message="I need guidance.">I need guidance</button>
+              <button type="button" data-message="I want to learn about your services.">Your services</button>
+            </div>
+            <form class="chat-input-row" id="chat-form">
+              <label class="sr-only" for="chat-input">Type your message</label>
+              <input id="chat-input" type="text" placeholder="Type a message..." autocomplete="off" maxlength="500">
+              <button type="submit" aria-label="Send message"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+            <div class="wati-connect">
+              <label for="wati-phone">Your WhatsApp number</label>
+              <div class="wati-phone-row">
+                <input id="wati-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="2547XXXXXXXX" maxlength="15">
+                <button type="button" id="wati-send" class="wati-send">Send via WATI</button>
+              </div>
+              <small id="wati-status" role="status">For an active WhatsApp conversation.</small>
+            </div>
+            <a class="whatsapp-handoff" id="whatsapp-handoff" href="https://wa.me/254740217065?text=Hello%20Speak%20Up%2C%20I%27d%20like%20some%20support." target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-whatsapp"></i> Open WhatsApp chat
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span></span> A safe space to be heard</p>
+        <h1 id="hero-title">A problem shared is <em>half solved.</em></h1>
+        <p class="hero-copy">Share what is weighing you down. We listen, offer guidance, and help you connect with a supportive community.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Share your story <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#about" class="btn btn-secondary">Learn more</a>
+        </div>
+        <div class="hero-trust">
+          <div><i class="fa-solid fa-heart"></i><span>Compassion</span></div>
+          <div><i class="fa-solid fa-lock"></i><span>Respect</span></div>
+          <div><i class="fa-solid fa-people-group"></i><span>Community</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="visual-card">
+            <i class="fa-solid fa-comments"></i>
+            <span>Your voice matters.</span>
+          </div>
+          <div class="visual-ring"></div>
+        </div>
+        <div class="about-content reveal">
+          <p class="eyebrow dark"><span></span> About Speak Up</p>
+          <h2>Connection can make difficult moments feel less lonely.</h2>
+          <p>We are a community built around listening, empathy, and practical encouragement. Speak Up gives people a welcoming place to share experiences, seek guidance, and find strength through connection.</p>
+          <p>Everyone deserves to feel heard. Whether you need encouragement, direction, or simply someone to listen, you do not have to face every challenge alone.</p>
+          <div class="value-list">
+            <div><i class="fa-solid fa-check"></i><span>A respectful and welcoming community</span></div>
+            <div><i class="fa-solid fa-check"></i><span>Guidance for everyday life challenges</span></div>
+            <div><i class="fa-solid fa-check"></i><span>Support that puts people first</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span></span> How we help</p>
+          <h2>Support for the challenges that matter to you.</h2>
+          <p>Explore the areas where our community provides encouragement, guidance, and practical support.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="service-icon"><i class="fa-solid fa-comments"></i></span>
+            <h3>Consultations</h3>
+            <p>A listening space where you can talk through challenges and receive supportive guidance.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon"><i class="fa-solid fa-compass"></i></span>
+            <h3>Guidance</h3>
+            <p>Practical direction for navigating difficult decisions and everyday life situations.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon"><i class="fa-solid fa-bolt"></i></span>
+            <h3>Motivational Talks</h3>
+            <p>Encouragement designed to build confidence, resilience, and a positive outlook.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon"><i class="fa-solid fa-briefcase"></i></span>
+            <h3>Business Guidance</h3>
+            <p>Helpful perspectives for entrepreneurs and small business owners on their journey.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon"><i class="fa-solid fa-user-tie"></i></span>
+            <h3>Career Coaching</h3>
+            <p>Support for exploring career options, setting goals, and planning your next steps.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon"><i class="fa-solid fa-seedling"></i></span>
+            <h3>Lifestyle Coaching</h3>
+            <p>Encouragement to build sustainable habits and work toward a more balanced life.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stories" id="testimonials">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow dark"><span></span> Community voices</p>
+          <h2>Stories of support and encouragement.</h2>
+        </div>
+
+        <div class="testimonial-shell reveal">
+          <button class="slider-control prev" type="button" aria-label="Previous story"><i class="fa-solid fa-arrow-left"></i></button>
+          <div class="testimonial-viewport">
+            <div class="testimonial-track">
+              <article class="testimonial-card">
+                <div class="quote-mark">“</div>
+                <p>I shared what I was going through and felt genuinely listened to. The encouragement helped me see a way forward.</p>
+                <footer><strong>Daniel K.</strong><span>Community member</span></footer>
+              </article>
+              <article class="testimonial-card">
+                <div class="quote-mark">“</div>
+                <p>I was going through a difficult season, but connecting with supportive people reminded me that I was not alone.</p>
+                <footer><strong>J. Randal</strong><span>Community member</span></footer>
+              </article>
+              <article class="testimonial-card">
+                <div class="quote-mark">“</div>
+                <p>Getting another perspective gave me confidence to rebuild and keep moving forward one step at a time.</p>
+                <footer><strong>Jane D.</strong><span>Community member</span></footer>
+              </article>
+              <article class="testimonial-card">
+                <div class="quote-mark">“</div>
+                <p>The career guidance helped me think more clearly about my strengths and the direction I wanted to take.</p>
+                <footer><strong>Duncan I.</strong><span>Community member</span></footer>
+              </article>
+            </div>
+          </div>
+          <button class="slider-control next" type="button" aria-label="Next story"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="slider-dots" aria-label="Story navigation"></div>
+      </div>
+    </section>
+
+    <section class="section community" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span></span> Stronger together</p>
+          <h2>Every conversation can create a ripple of hope.</h2>
+        </div>
+        <div class="community-grid">
+          <div class="community-panel panel-large reveal"><i class="fa-solid fa-handshake"></i><span>Connect</span></div>
+          <div class="community-panel reveal"><i class="fa-solid fa-ear-listen"></i><span>Listen</span></div>
+          <div class="community-panel reveal"><i class="fa-solid fa-lightbulb"></i><span>Grow</span></div>
+          <div class="community-panel panel-wide reveal"><i class="fa-solid fa-hands-holding-circle"></i><span>Support begins with showing up for one another.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow dark"><span></span> Get in touch</p>
+          <h2>Ready to start the conversation?</h2>
+          <p>Send us a message and we will get back to you as soon as possible.</p>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-location-dot"></i><span>98-90110 Mbiuni, Machakos County, Kenya</span></li>
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:info@speakupsite.co.ke">info@speakupsite.co.ke</a></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+254740217065">+254 740 217 065</a></li>
+            <li><i class="fa-solid fa-clock"></i><span>Monday–Friday: 8:30 AM–6:00 PM</span></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2">
+          </div>
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" autocomplete="off" required minlength="3" maxlength="120">
+          </div>
+          <div class="form-row">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" maxlength="5000"></textarea>
+          </div>
+          <div class="form-honeypot" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn btn-primary" type="submit">Send message <i class="fa-solid fa-paper-plane"></i></button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#top" class="brand footer-brand"><span class="brand-mark"><i class="fa-solid fa-comment-dots"></i></span><span>Speak <strong>Up</strong></span></a>
+      <p>© <span id="year"></span> Speak Up. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EmailJS powers the free contact-form email delivery. The public key is safe to expose in frontend code. -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <script>
+    window.SPEAKUP_WATI_WIDGET = {
+      enabled: true,
+      phoneNumber: "254740217065",
+      brandName: "Speak Up",
+      welcomeText: "Hi there!\nHow can I help you?",
+      messageText: "Hello Speak Up, I would like some support.",
+      autoShow: false
+    };
+  </script>
+  <script src="https://wati-integration-prod-service.clare.ai/v2/watiWidget.js?38902" async></script>
+</body>
+</html>
